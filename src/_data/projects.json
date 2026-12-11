@@ -16,6 +16,20 @@
     "lang": "ja"
   },
   {
+    "title": "Mojidata Map",
+    "year": 2026,
+    "url": "https://mojidata-map.ryusei.dev/",
+    "en": "Find Unicode characters by name or code point, inspect their properties, and collect them in an editing buffer.",
+    "ja": "Unicodeの文字を名前や符号位置で探し、属性を調べたり、選んだ文字を編集バッファに集めたりできます。"
+  },
+  {
+    "title": "SunVox Projects",
+    "year": 2024,
+    "url": "https://sunvox-projects.ryusei.dev/",
+    "en": "Play SunVox tracks and try out synthesizer instruments in your browser.",
+    "ja": "SunVoxの楽曲をブラウザで再生し、シンセ音源の音を試せます。"
+  },
+  {
     "title": "Mojidata Web App",
     "year": 2023,
     "url": "https://mojidata.ryusei.dev/",
