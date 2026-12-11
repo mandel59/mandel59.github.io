@@ -1,10 +1,26 @@
 [
   {
+    "title": "カタヅメ",
+    "year": 2026,
+    "url": "https://katazume.ryusei.dev/",
+    "en": "Fit shapes together to build a proof of the given proposition.",
+    "ja": "変数や関数の図形を組み合わせ、指定された型の式を作るパズル。",
+    "lang": "ja"
+  },
+  {
+    "title": "曲面囲碁",
+    "year": 2026,
+    "url": "https://kyokugo.ryusei.dev/",
+    "en": "Play Go on a sphere or a torus against the computer or a second player.",
+    "ja": "球面やトーラスの盤で、AI対局や同じ端末での二人対局を楽しめます。",
+    "lang": "ja"
+  },
+  {
     "title": "Mojidata Web App",
     "year": 2023,
     "url": "https://mojidata.ryusei.dev/",
-    "en": "CJKV character database and search utilities",
-    "ja": "漢字データベースと検索ユーティリティ"
+    "en": "Search characters by their components, readings, stroke counts, or Unicode code points.",
+    "ja": "字形の構成・読み・画数・Unicode符号位置から漢字を検索できます。"
   },
   {
     "title": "Erq - Easy Relational Query Language",
@@ -39,8 +55,8 @@
     "title": "Mojidata",
     "year": 2020,
     "url": "https://github.com/mandel59/mojidata",
-    "en": "CJKV character database and search utilities",
-    "ja": "漢字データベースと検索ユーティリティ"
+    "en": "A CJKV character database with a command-line interface, an API, and tools for ideographic description sequences.",
+    "ja": "漢字データベースと、そのデータを利用するためのCLI・API・IDS処理ツール。"
   },
   {
     "title": "Midivis",
@@ -48,6 +64,13 @@
     "url": "https://midivis.ryusei.dev/",
     "en": "Visualize chord and playing using Web MIDI API",
     "ja": "和音と演奏の可視化。Web MIDI APIを使っています。"
+  },
+  {
+    "title": "sqlite-wasm",
+    "year": 2017,
+    "url": "https://github.com/mandel59/sqlite-wasm",
+    "en": "A WebAssembly build of SQLite.",
+    "ja": "SQLiteをWebAssemblyにコンパイルするプロジェクト。"
   },
   {
     "title": "mplus_build",
@@ -90,7 +113,7 @@
     "title": "漢字情報検索 MJView",
     "year": 2011,
     "url": "https://mandel59.github.io/webmjview/",
-    "en": "",
+    "en": "Look up characters in the Moji-Joho-Kiban character data table.",
     "ja": "文字情報基盤文字情報一覧表のデータから検索する。",
     "lang": "ja"
   }

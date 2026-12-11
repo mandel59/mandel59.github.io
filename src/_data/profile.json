@@ -16,29 +16,29 @@
   "email": "mandel59@gmail.com",
   "links": [
     {
-      "label": "Blog (in Japanese)",
-      "url": "http://mandel59.hateblo.jp/",
+      "label": "Blog (日本語)",
+      "url": "https://mandel59.hateblo.jp/",
       "hreflang": "ja"
     },
     {
-      "label": "github.com/mandel59",
+      "label": "GitHub",
       "url": "https://github.com/mandel59"
     },
     {
-      "label": "twitter.com/mandel59",
-      "url": "https://twitter.com/mandel59"
+      "label": "X",
+      "url": "https://x.com/mandel59"
     },
     {
-      "label": "mstdn.jp/@mandel59",
+      "label": "Mastodon",
       "url": "https://mstdn.jp/@mandel59",
       "rel": "me"
     },
     {
-      "label": "misskey.io/@mandel59",
+      "label": "Misskey",
       "url": "https://misskey.io/@mandel59"
     },
     {
-      "label": "bsky.app/profile/mandel59.ryusei.dev",
+      "label": "Bluesky",
       "url": "https://bsky.app/profile/mandel59.ryusei.dev"
     }
   ]
