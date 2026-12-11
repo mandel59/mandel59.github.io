@@ -31,6 +31,18 @@ layout: base.njk
   </dl>
 </section>
 
+<section id="presentations">
+  <h2><a href="#presentations">Presentations</a></h2>
+  <dl class="projects">
+    {% for talk in presentations %}
+    <div>
+      <dt><a href="{{ talk.url }}" lang="{{ talk.lang }}" hreflang="{{ talk.lang }}">{{ talk.title }}</a></dt>
+      <dd>{{ talk.event }} · <time datetime="{{ talk.date }}">{{ talk.date }}</time></dd>
+    </div>
+    {% endfor %}
+  </dl>
+</section>
+
 <section id="thesis">
   <h2><a href="#thesis">Thesis</a></h2>
   <div lang="ja">
