@@ -37,7 +37,7 @@ layout: base.njk
     {% for talk in presentations %}
     <div>
       <dt><a href="{{ talk.url }}" lang="{{ talk.lang }}" hreflang="{{ talk.lang }}">{{ talk.title }}</a></dt>
-      <dd>{{ talk.event }} · <time datetime="{{ talk.date }}">{{ talk.date }}</time></dd>
+      <dd>{% if talk.eventUrl %}<a href="{{ talk.eventUrl }}">{{ talk.event }}</a>{% else %}{{ talk.event }}{% endif %} · <time datetime="{{ talk.date }}">{{ talk.date }}</time></dd>
     </div>
     {% endfor %}
   </dl>
