@@ -16,6 +16,11 @@
   "email": "mandel59@gmail.com",
   "links": [
     {
+      "label": "ryusei.dev サイトマップ",
+      "url": "https://ryusei.dev/",
+      "hreflang": "ja"
+    },
+    {
       "label": "Blog (日本語)",
       "url": "https://mandel59.hateblo.jp/",
       "hreflang": "ja"
