@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="author" href="/#ryusei">
+  <title>{% if title %}{{ title }} · {% endif %}{{ profile.given }} {{ profile.family }}</title>
+  <link rel="stylesheet" href="/normalize.css">
+  <link rel="stylesheet" href="/milligram.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    {{ content | safe }}
+  </main>
+</body>
+</html>

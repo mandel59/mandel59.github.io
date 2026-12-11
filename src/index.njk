@@ -1,0 +1,49 @@
+---
+layout: base.njk
+---
+<header id="ryusei" vocab="https://schema.org/" typeof="Person">
+  <link property="url" href="/">
+  {% for name in profile.names %}
+  <meta property="name" lang="{{ name.lang }}" content="{{ name.family }} {{ name.given }}">
+  <meta property="givenName" lang="{{ name.lang }}" content="{{ name.given }}">
+  <meta property="familyName" lang="{{ name.lang }}" content="{{ name.family }}">
+  {% endfor %}
+  <h1 property="name"><span property="givenName">{{ profile.given }}</span> <span property="familyName">{{ profile.family }}</span></h1>
+  <p class="native-name" lang="ja">{{ profile.names[0].family }} {{ profile.names[0].given }}</p>
+  <ul class="links">
+    {% for link in profile.links %}
+    <li><a property="url" href="{{ link.url }}"{% if link.hreflang %} hreflang="{{ link.hreflang }}"{% endif %}{% if link.rel %} rel="{{ link.rel }}"{% endif %}>{{ link.label }}</a></li>
+    {% endfor %}
+    <li><a href="mailto:{{ profile.email }}"><span property="email">{{ profile.email }}</span></a></li>
+  </ul>
+</header>
+
+<section id="personal-projects">
+  <h2><a href="#personal-projects">Personal Projects</a></h2>
+  <dl class="projects">
+    {% for project in projects %}
+    <div>
+      <dt><a href="{{ project.url }}"{% if project.lang %} lang="{{ project.lang }}" hreflang="{{ project.lang }}"{% endif %}>{{ project.title }}</a> <time>{{ project.year }}</time></dt>
+      {% if project.en %}<dd>{{ project.en }}</dd>{% endif %}
+      <dd lang="ja">{{ project.ja }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section id="thesis">
+  <h2><a href="#thesis">Thesis</a></h2>
+  <div lang="ja">
+    <p><a href="{{ thesis.url }}">{{ thesis.title }}</a></p>
+    <p>{{ thesis.author }} · {{ thesis.publication }}, {{ thesis.year }}</p>
+  </div>
+</section>
+
+<section id="other-activities">
+  <h2><a href="#other-activities">Other Activities</a></h2>
+  <ul class="links">
+    {% for link in activities %}
+    <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+</section>

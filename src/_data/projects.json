@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Mojidata Web App",
+    "year": 2023,
+    "url": "https://mojidata.ryusei.dev/",
+    "en": "CJKV character database and search utilities",
+    "ja": "漢字データベースと検索ユーティリティ"
+  },
+  {
+    "title": "Erq - Easy Relational Query Language",
+    "year": 2022,
+    "url": "https://github.com/mandel59/erq",
+    "en": "AltSQL language for casual data analysis",
+    "ja": "カジュアルなデータ分析のためのAltSQL言語"
+  },
+  {
+    "title": "PPI Calc",
+    "year": 2022,
+    "url": "https://ppicalc.ryusei.dev/",
+    "en": "Display resolution calculator",
+    "ja": "ディスプレイ解像度計算機"
+  },
+  {
+    "title": "Bonji Input",
+    "year": 2021,
+    "url": "https://mandel59.github.io/bonji-input/",
+    "en": "Input Siddhaṁ script using your ASCII keyboard.",
+    "ja": "梵字入力アプリ"
+  },
+  {
+    "title": "麻雀 役・聴牌判定器",
+    "year": 2021,
+    "url": "https://mandel59.github.io/mahjong/",
+    "en": "Mahjong calculator",
+    "ja": "与えた手牌の待ちや点数を計算します。",
+    "lang": "ja"
+  },
+  {
+    "title": "Mojidata",
+    "year": 2020,
+    "url": "https://github.com/mandel59/mojidata",
+    "en": "CJKV character database and search utilities",
+    "ja": "漢字データベースと検索ユーティリティ"
+  },
+  {
+    "title": "Midivis",
+    "year": 2020,
+    "url": "https://midivis.ryusei.dev/",
+    "en": "Visualize chord and playing using Web MIDI API",
+    "ja": "和音と演奏の可視化。Web MIDI APIを使っています。"
+  },
+  {
+    "title": "mplus_build",
+    "year": 2015,
+    "url": "https://github.com/mandel59/mplus_build",
+    "en": "working directory for building of M+ outline fonts",
+    "ja": "M+アウトラインフォント生成用作業ディレクトリ"
+  },
+  {
+    "title": "Unifill",
+    "year": 2013,
+    "url": "https://github.com/mandel59/unifill",
+    "en": "Cross-platform Unicode library for Haxe.",
+    "ja": "Haxe用のクロスプラットフォームUnicodeライブラリ"
+  },
+  {
+    "title": "Unicode Emoji for You",
+    "year": 2012,
+    "url": "https://mandel59.github.io/emoji4u/",
+    "en": "Present random Droid emoji for you.",
+    "ja": "きょうの絵文字をあなたに"
+  },
+  {
+    "title": "明朝體フォント むつき",
+    "year": 2012,
+    "url": "https://mandel59.github.io/mutsuki/",
+    "en": "Old-style Mincho font",
+    "ja": "昔の活字体の雰囲気を持つ明朝体フォント。",
+    "lang": "ja"
+  },
+  {
+    "title": "M+ ウェブフォントサンプル",
+    "year": 2012,
+    "url": "https://mandel59.github.io/mplus_samples/",
+    "en": "Web font experiments for OpenType features",
+    "ja": "OpenType features実装実験用ページ。",
+    "lang": "ja"
+  },
+  {
+    "title": "漢字情報検索 MJView",
+    "year": 2011,
+    "url": "https://mandel59.github.io/webmjview/",
+    "en": "",
+    "ja": "文字情報基盤文字情報一覧表のデータから検索する。",
+    "lang": "ja"
+  }
+]

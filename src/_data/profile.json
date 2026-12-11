@@ -1,0 +1,45 @@
+{
+  "given": "Ryusei",
+  "family": "Yamaguchi",
+  "names": [
+    {
+      "lang": "ja",
+      "family": "山口",
+      "given": "隆成"
+    },
+    {
+      "lang": "ja-Hira",
+      "family": "やまぐち",
+      "given": "りゅうせい"
+    }
+  ],
+  "email": "mandel59@gmail.com",
+  "links": [
+    {
+      "label": "Blog (in Japanese)",
+      "url": "http://mandel59.hateblo.jp/",
+      "hreflang": "ja"
+    },
+    {
+      "label": "github.com/mandel59",
+      "url": "https://github.com/mandel59"
+    },
+    {
+      "label": "twitter.com/mandel59",
+      "url": "https://twitter.com/mandel59"
+    },
+    {
+      "label": "mstdn.jp/@mandel59",
+      "url": "https://mstdn.jp/@mandel59",
+      "rel": "me"
+    },
+    {
+      "label": "misskey.io/@mandel59",
+      "url": "https://misskey.io/@mandel59"
+    },
+    {
+      "label": "bsky.app/profile/mandel59.ryusei.dev",
+      "url": "https://bsky.app/profile/mandel59.ryusei.dev"
+    }
+  ]
+}
