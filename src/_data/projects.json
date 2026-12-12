@@ -1,5 +1,12 @@
 [
   {
+    "title": "FPV Drone Sim",
+    "year": 2026,
+    "url": "https://dronesim.ryusei.dev/",
+    "en": "Practice flying a drone from a first-person view and race through gates in your browser.",
+    "ja": "一人称視点でドローンを操縦し、コース上のゲートを順にくぐってタイムを競えます。"
+  },
+  {
     "title": "カタヅメ",
     "year": 2026,
     "url": "https://katazume.ryusei.dev/",
